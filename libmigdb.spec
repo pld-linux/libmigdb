@@ -1,12 +1,12 @@
 Summary:	Library handling GDB/MI interface
 Summary(pl.UTF-8):	Biblioteka obsługująca interfejs GDB/MI
 Name:		libmigdb
-Version:	0.8.12
+Version:	0.8.13
 Release:	1
 License:	GPL v2
 Group:		Development/Libraries
 Source0:	http://dl.sourceforge.net/libmigdb/%{name}-%{version}.tar.bz2
-# Source0-md5:	2dfbc888adef6dff28f52d3c44b86962
+# Source0-md5:	e4a59a60296244023b140ec862b5e18e
 URL:		http://sourceforge.net/projects/libmigdb/
 BuildRequires:	libstdc++-devel
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
